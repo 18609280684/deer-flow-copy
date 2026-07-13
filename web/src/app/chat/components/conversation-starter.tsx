@@ -8,10 +8,10 @@ import { cn } from "~/lib/utils";
 import { Welcome } from "./welcome";
 
 const questions = [
-  "How many times taller is the Eiffel Tower than the tallest building in the world?",
-  "How many years does an average Tesla battery last compared to a gasoline engine?",
-  "How many liters of water are required to produce 1 kg of beef?",
-  "How many times faster is the speed of light compared to the speed of sound?",
+  "Analyze today's BTC trend and summarize bullish vs bearish signals.",
+  "Build a risk-aware trading plan for NVDA around the next earnings catalyst.",
+  "Compare SPY, QQQ, and IWM momentum over multiple timeframes.",
+  "Create a watchlist for high-liquidity AI stocks with entry and invalidation levels.",
 ];
 export function ConversationStarter({
   className,
@@ -29,7 +29,7 @@ export function ConversationStarter({
         {questions.map((question, index) => (
           <motion.li
             key={question}
-            className="flex w-1/2 shrink-0 p-2 active:scale-105"
+            className="flex w-1/2 shrink-0 p-2 active:scale-[1.02]"
             style={{ transition: "all 0.2s ease-out" }}
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
@@ -41,12 +41,12 @@ export function ConversationStarter({
             }}
           >
             <div
-              className="bg-card text-muted-foreground cursor-pointer rounded-2xl border px-4 py-4 opacity-75 transition-all duration-300 hover:opacity-100 hover:shadow-md"
+              className="group border-border/60 bg-card/90 text-muted-foreground hover:border-brand/40 hover:text-foreground relative min-h-24 cursor-pointer overflow-hidden rounded-2xl border px-4 py-4 opacity-90 shadow-sm transition-colors duration-200 hover:opacity-100"
               onClick={() => {
                 onSend?.(question);
               }}
             >
-              {question}
+              <span className="relative">{question}</span>
             </div>
           </motion.li>
         ))}

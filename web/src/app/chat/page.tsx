@@ -19,18 +19,18 @@ const Main = dynamic(() => import("./main"), {
   ssr: false,
   loading: () => (
     <div className="flex h-full w-full items-center justify-center">
-      Loading DeerFlow...
+      Loading AITRADING...
     </div>
   ),
 });
 
 export default function HomePage() {
   return (
-    <div className="flex h-screen w-screen justify-center overscroll-none">
-      <header className="fixed top-0 left-0 flex h-12 w-full items-center justify-between px-4">
+    <div className="from-background via-background relative flex h-screen w-screen justify-center overflow-hidden overscroll-none bg-[radial-gradient(circle_at_top_left,rgba(0,122,255,0.12),transparent_30%),radial-gradient(circle_at_bottom_right,rgba(16,185,129,0.10),transparent_32%)]">
+      <header className="border-border/60 bg-background/90 fixed top-3 left-1/2 z-30 flex h-12 w-[min(calc(100%-2rem),1120px)] -translate-x-1/2 items-center justify-between rounded-2xl border px-4 shadow-sm">
         <Logo />
         <div className="flex items-center">
-          <Tooltip title="Star DeerFlow on GitHub">
+          <Tooltip title="Star AITRADING on GitHub">
             <Button variant="ghost" size="icon" asChild>
               <Link
                 href="https://github.com/bytedance/deer-flow"
