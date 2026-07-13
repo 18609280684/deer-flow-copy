@@ -6,10 +6,13 @@ import Link from "next/link";
 export function Logo() {
   return (
     <Link
-      className="opacity-70 transition-opacity duration-300 hover:opacity-100"
+      className="group flex items-center gap-2 font-semibold tracking-tight opacity-90 transition-opacity duration-300 hover:opacity-100"
       href="/"
     >
-      🦌 DeerFlow
+      <span className="from-brand flex h-7 w-7 items-center justify-center rounded-xl bg-gradient-to-br to-emerald-400 text-xs text-white shadow-sm">
+        AI
+      </span>
+      <span>AITRADING</span>
     </Link>
   );
 }
